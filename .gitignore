@@ -1,0 +1,10 @@
+/.idea
+/__pycache__
+/.DS_Store
+/GANerAid.egg-info
+/dist
+/build
+/venv
+/main.py
+/.ipynb_checkpoints
+/MANIFEST

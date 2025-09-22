@@ -1,0 +1,28 @@
+2 random samples (Generated Data csv) evaluated for Combinations2 [33%]
+1 random samples (Generated Data csv) evaluated for Combinations3 [25%]
+
+
+
+
+
+
+
+
+
+
+p-value (n = 400)
+CoefficientImag2H		: 0.0013892122263609065
+CoefficientImag4H		: 5.734916396187024e-07
+DisplacementPowerFactor	: 4.2041592133871455e-08
+
+
+Mean (n = 400)
+CoefficientImag2H		: ORIGINAL[0.134060] 	GENERATED [0.117992]
+CoefficientImag4H		: ORIGINAL[0.086596] 	GENERATED [0.079964]
+DisplacementPowerFactor	: ORIGINAL[0.997053] 	GENERATED [0.999686]
+
+
+Standard Deviation (n = 400)
+CoefficientImag2H		: ORIGINAL[0.034337] 	GENERATED [0.052685]
+CoefficientImag4H		: ORIGINAL[0.006195] 	GENERATED [0.019547]
+DisplacementPowerFactor	: ORIGINAL[0.005408] 	GENERATED [0.000575]
